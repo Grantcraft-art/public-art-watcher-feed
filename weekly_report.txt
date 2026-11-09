@@ -2,41 +2,24 @@
 PUBLIC ART WATCHER
 ============================================================
 
-Open opportunities: 30
+Open opportunities: 31
 Upcoming opportunities: 0
-Expired or completed opportunities: 15
+Expired or completed opportunities: 14
 Possible new monitored items: 0
 New opportunities: 2
 Changed opportunities: 1
 Errors: 0
 
 ------------------------------------------------------------
-1. Kunstkonsulent forprosjekt – ny skole og flerbrukshall, Nesoddtangen
+1. Kunstkonsulent til utsmykking ny legevaktbygning i Moss kommune
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-11-06 (4 days left)
-Budget: 200 000 NOK
-Contact email: kunst@nesodden.kommune.no
-Change status: unchanged
-
-URL:
-https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-forprosjekt-ny-skole-og-flerbrukshall-nesoddtangen/
-
-Application URL:
-mailto:kunst@nesodden.kommune.no?subject=Søknad på: Kunstkonsulent%20forprosjekt%20%E2%80%93%20ny%20skole%20og%20flerbrukshall%2C%20Nesoddtangen
-
-------------------------------------------------------------
-2. Kunstkonsulent til utsmykking ny legevaktbygning i Moss kommune
-
-Source: KORO Oppdragsportal
-Country: Norway
-Type: Art consultant
-Deadline: 2026-11-13 (11 days left)
+Deadline: 2026-11-13 (4 days left)
 Budget: 500 000 NOK
 Contact email: arnt.normann.fredheim@moss.kommune.no
-Change status: new
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-til-utsmykking-ny-legevaktbygning-i-moss-kommune/
@@ -45,15 +28,15 @@ Application URL:
 mailto:arnt.normann.fredheim@moss.kommune.no?subject=Søknad på: Kunstkonsulent%20til%20utsmykking%20ny%20legevaktbygning%20i%20Moss%20kommune&cc=glenn.johannessen@mkeiendom.no
 
 ------------------------------------------------------------
-3. KORO søker kurator til prosjekt for Museene i Akershus, Grinimuseet
+2. KORO søker kurator til prosjekt for Museene i Akershus, Grinimuseet
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-11-15 (13 days left)
+Deadline: 2026-11-15 (6 days left)
 Budget: 260 000 NOK
 Contact email: post@koro.no
-Change status: new
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/koro-soker-kurator-til-prosjekt-for-museene-i-akershus-grinimuseet/
@@ -62,12 +45,12 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20prosjekt%20for%20Museene%20i%20Akershus%2C%20Grinimuseet&cc=akh@koro.no
 
 ------------------------------------------------------------
-4. Kunstkonsulent for Bryn skole, Bærum kommune
+3. Kunstkonsulent for Bryn skole, Bærum kommune
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-11-23 (21 days left)
+Deadline: 2026-11-23 (14 days left)
 Budget: 2 000 000 NOK
 Contact email: kulturogsamarbeid@baerum.kommune.no
 Change status: unchanged
@@ -79,12 +62,29 @@ Application URL:
 mailto:kulturogsamarbeid@baerum.kommune.no?subject=Søknad på: Kunstkonsulent%20for%20Bryn%20skole%2C%20B%C3%A6rum%20kommune&cc=isabel.shergill@baerum.kommune.no
 
 ------------------------------------------------------------
+4. Omfattende kunstdokumentasjonsoppdrag i Innlandet - fotodokumentasjon og registrering av kunstverk i fylkeshusene
+
+Source: KORO Oppdragsportal
+Country: Norway
+Type: Art consultant
+Deadline: 2026-11-26 (17 days left)
+Budget: Not listed on source page (NOK)
+Contact email: siri.leira@oplandia.no
+Change status: new
+
+URL:
+https://www.offentligkunstoppdrag.no/utlysning/omfattende-kunstdokumentasjonsoppdrag-i-innlandet-fotodokumentasjon-og-registrering-av-kunstverk-i-fylkeshusene/
+
+Application URL:
+mailto:siri.leira@oplandia.no?subject=Søknad på: Omfattende%20kunstdokumentasjonsoppdrag%20i%20Innlandet%20-%20fotodokumentasjon%20og%20registrering%20av%20kunstverk%20i%20fylkeshusene&cc=christel.sverre@kunstbanken.no
+
+------------------------------------------------------------
 5. Kunstkonsulent til Bjørneklova barnehage, Fredrikstad
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-01 (29 days left)
+Deadline: 2026-12-01 (22 days left)
 Budget: 610 000 NOK
 Contact email: postmottak@fredrikstad.kommune.no
 Change status: unchanged
@@ -101,7 +101,7 @@ mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Kunstkonsulent%20t
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-01 (29 days left)
+Deadline: 2026-12-01 (22 days left)
 Budget: 900 000 NOK
 Contact email: postmottak@fredrikstad.kommune.no
 Change status: unchanged
@@ -113,12 +113,29 @@ Application URL:
 mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Kunstkonsulent%20til%20St.%20Hansfjellet%20parkeringshus%20og%20tilfluktsrom&cc=ireost@fredrikstad.kommune.no
 
 ------------------------------------------------------------
-7. OPEN CALL- MELD DIN INTERESSE: Åpen prekvalifisering kunstprosjekt Nye Aker og Nye Rikshospitalet (ARH)
+7. Open Call for Saften flerbrukshus på Leikanger
+
+Source: KORO Oppdragsportal
+Country: Norway
+Type: Open prequalification
+Deadline: 2026-12-07 (28 days left)
+Budget: 700 000 NOK
+Contact email: postmottak@sogndal.kommune.no
+Change status: new
+
+URL:
+https://www.offentligkunstoppdrag.no/utlysning/open-call-for-saften-flerbrukshus-pa-leikanger/
+
+Application URL:
+mailto:postmottak@sogndal.kommune.no?subject=Søknad på: Open%20Call%20for%20Saften%20flerbrukshus%20p%C3%A5%20Leikanger
+
+------------------------------------------------------------
+8. OPEN CALL- MELD DIN INTERESSE: Åpen prekvalifisering kunstprosjekt Nye Aker og Nye Rikshospitalet (ARH)
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-12-18 (46 days left)
+Deadline: 2026-12-18 (39 days left)
 Budget: 68 000 000 NOK
 Contact email: kunst.arh@sykehusbygg.no
 Change status: unchanged
@@ -130,12 +147,12 @@ Application URL:
 mailto:kunst.arh@sykehusbygg.no?subject=Søknad på: OPEN%20CALL-%20MELD%20DIN%20INTERESSE%3A%20%C3%85pen%20prekvalifisering%20kunstprosjekt%20%20Nye%20Aker%20%20og%20Nye%20Rikshospitalet%20%28ARH%29
 
 ------------------------------------------------------------
-8. Åpen invitasjon til kunstnaren – Meldt din interesse! Kunstprosjekt ved Fjordane folkehøgskule
+9. Åpen invitasjon til kunstnaren – Meldt din interesse! Kunstprosjekt ved Fjordane folkehøgskule
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-03-10 (128 days left)
+Deadline: 2027-03-10 (121 days left)
 Budget: Not listed on source page (NOK)
 Contact email: saskia.burleson@fjordane.fhs.no
 Change status: unchanged
@@ -147,7 +164,7 @@ Application URL:
 mailto:saskia.burleson@fjordane.fhs.no?subject=Søknad på: %C3%85pen%20invitasjon%20til%20kunstnaren%20%E2%80%93%20Meldt%20din%20interesse%21%20Kunstprosjekt%20ved%20Fjordane%20folkeh%C3%B8gskule
 
 ------------------------------------------------------------
-9. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
+10. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -164,7 +181,7 @@ Application URL:
 mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Arena%20Fredrikstad%3A%20Oppdrag%20for%20to%20kunstkonsulenter%2Fkuratorer&cc=ireost@fredrikstad.kommune.no
 
 ------------------------------------------------------------
-10. Kunstkonsulent for Nye Trudvang skule
+11. Kunstkonsulent for Nye Trudvang skule
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -181,7 +198,24 @@ Application URL:
 mailto:petra@kunstsenter.no?subject=Søknad på: Kunstkonsulent%20for%20Nye%20Trudvang%20skule
 
 ------------------------------------------------------------
-11. Kunstlandskap MIDT - Frøya kommune søker Kunstkonsulent
+12. Kunstkonsulent for Rud videregående skole
+
+Source: KORO Oppdragsportal
+Country: Norway
+Type: Art consultant
+Deadline: Not parsed (date not parsed)
+Budget: 8 491 000 NOK
+Contact email: post@afk.no
+Change status: changed
+
+URL:
+https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-for-rud-videregaende-skole/
+
+Application URL:
+mailto:post@afk.no?subject=Søknad på: Kunstkonsulent%20for%20Rud%20videreg%C3%A5ende%20skole&cc=synnoveoy@afk.no
+
+------------------------------------------------------------
+13. Kunstlandskap MIDT - Frøya kommune søker Kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -198,7 +232,7 @@ Application URL:
 mailto:postmottak@froya.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Fr%C3%B8ya%20kommune%20s%C3%B8ker%20Kunstkonsulent&cc=frode.larsen@froya.kommune.no
 
 ------------------------------------------------------------
-12. Kunstlandskap MIDT - Gjemnes kommune søker kunstkonsulent
+14. Kunstlandskap MIDT - Gjemnes kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -215,7 +249,7 @@ Application URL:
 mailto:post@gjemnes.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Gjemnes%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=siri.ohren@gjemnes.kommune.no
 
 ------------------------------------------------------------
-13. Kunstlandskap MIDT - Kunstkonsulent søkes til Leka kommune
+15. Kunstlandskap MIDT - Kunstkonsulent søkes til Leka kommune
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -232,7 +266,7 @@ Application URL:
 mailto:annirenjamtoy@gmail.com?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Kunstkonsulent%20s%C3%B8kes%20til%20Leka%20kommune&cc=annirenjamtoy@gmail.com
 
 ------------------------------------------------------------
-14. Kunstlandskap MIDT - Molde kommune søker kunstkonsulent
+16. Kunstlandskap MIDT - Molde kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -249,7 +283,7 @@ Application URL:
 mailto:postmottak@molde.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Molde%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=astrid.drejer@molde.kommune.no
 
 ------------------------------------------------------------
-15. Kunstlandskap MIDT - Namsos kommune søker kunstkonsulent
+17. Kunstlandskap MIDT - Namsos kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -266,7 +300,7 @@ Application URL:
 mailto:postmottak@namsos.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Namsos%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=gudrun.flatebo@namsos.kommune.no
 
 ------------------------------------------------------------
-16. Kunstlandskap MIDT - Selbu kommune søker kunstkonsulent
+18. Kunstlandskap MIDT - Selbu kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -283,7 +317,7 @@ Application URL:
 mailto:Ivar.Aas@selbu.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Selbu%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=Mikal.Mo@selbu.kommune.no
 
 ------------------------------------------------------------
-17. Kunstlandskap MIDT - Smøla søker kunstkonsulent
+19. Kunstlandskap MIDT - Smøla søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -300,7 +334,7 @@ Application URL:
 mailto:post@smola.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Sm%C3%B8la%20s%C3%B8ker%20kunstkonsulent&cc=gunnlaug.kristiansen@smola.kommune.no
 
 ------------------------------------------------------------
-18. Kunstlandskap MIDT - Stjørdal kommune søker kunstkonsulent
+20. Kunstlandskap MIDT - Stjørdal kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -317,7 +351,7 @@ Application URL:
 mailto:postmottak@stjordal.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Stj%C3%B8rdal%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=lisbeth.lein@stjordal.kommune.no
 
 ------------------------------------------------------------
-19. Kunstlandskap MIDT - Surnadal kommune søker kunstkonsulent
+21. Kunstlandskap MIDT - Surnadal kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -334,7 +368,7 @@ Application URL:
 mailto:post@surnadal.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Surnadal%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=lilli.husby@surnadal.kommune.no
 
 ------------------------------------------------------------
-20. Kunstlandskap MIDT - Ulstein og Herøy kommunar søkjer kunstkonsulent
+22. Kunstlandskap MIDT - Ulstein og Herøy kommunar søkjer kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -351,7 +385,7 @@ Application URL:
 mailto:rebekka@ulstein-nf.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20Ulstein%20og%20Her%C3%B8y%20kommunar%20s%C3%B8kjer%20kunstkonsulent&cc=cecilie.roppen@ulstein.kommune.no,janine.muller@heroy.kommune.no,gabrielle.jeanette.valo@heroy.kommune.no
 
 ------------------------------------------------------------
-21. Kunstlandskap MIDT - Verdal kommune søker kunstkonsulent
+23. Kunstlandskap MIDT - Verdal kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -368,7 +402,7 @@ Application URL:
 mailto:postmottak@verdal.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20%20Verdal%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=marian.lyngsaunet@verdal.kommune.no,ingvild.aasen@verdal.kommune.no
 
 ------------------------------------------------------------
-22. Kunstlandskap MIDT - Åfjord kommune søker kunstkonsulent
+24. Kunstlandskap MIDT - Åfjord kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -385,7 +419,7 @@ Application URL:
 mailto:postmottak@afjord.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20%C3%85fjord%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=job@afjord.kommune.no,kirsten@kirstenbertelsen.com
 
 ------------------------------------------------------------
-23. Kunstlandskap MIDT - Ålesund kommune søker kunstkonsulent
+25. Kunstlandskap MIDT - Ålesund kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -402,7 +436,7 @@ Application URL:
 mailto:Alesund.Postmottak@alesund.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20-%20%C3%85lesund%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=sissel.lillebo.aarseth@alesund.kommune.no
 
 ------------------------------------------------------------
-24. Kunstlandskap MIDT – Fjord kommune søker kunstkonsulent
+26. Kunstlandskap MIDT – Fjord kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -419,7 +453,7 @@ Application URL:
 mailto:post@fjord.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20%E2%80%93%20Fjord%20kommune%20s%C3%B8ker%20kunstkonsulent
 
 ------------------------------------------------------------
-25. Kunstlandskap MIDT – Inderøy kommune søker kunstkonsulent
+27. Kunstlandskap MIDT – Inderøy kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -436,7 +470,7 @@ Application URL:
 mailto:postmottak@inderoy.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20%E2%80%93%20Inder%C3%B8y%20kommune%20s%C3%B8ker%20kunstkonsulent
 
 ------------------------------------------------------------
-26. Kunstlandskap MIDT – Kunstkonsulent søkes til Ørland kommune
+28. Kunstlandskap MIDT – Kunstkonsulent søkes til Ørland kommune
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -453,7 +487,7 @@ Application URL:
 mailto:postmottak@orland.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20%E2%80%93%20Kunstkonsulent%20s%C3%B8kes%20til%20%C3%98rland%20kommune&cc=Merete.Roskaft@orland.kommune.no,bitte.paulsen-aukan@orland.kommune.no,nina.gjolgasaether@orland.kommune.no
 
 ------------------------------------------------------------
-27. Kunstlandskap MIDT – Melhus kommune søker kunstkonsulent
+29. Kunstlandskap MIDT – Melhus kommune søker kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -470,7 +504,7 @@ Application URL:
 mailto:anne.sortomme@melhus.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT%20%E2%80%93%20Melhus%20kommune%20s%C3%B8ker%20kunstkonsulent&cc=Marit.Synnove.Grendal@melhus.kommune.no
 
 ------------------------------------------------------------
-28. Kunstlandskap MIDT- Snåsa kommune søker Kunstkonsulent
+30. Kunstlandskap MIDT- Snåsa kommune søker Kunstkonsulent
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -487,7 +521,7 @@ Application URL:
 mailto:postmottak@snasa.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT-%20Sn%C3%A5sa%20kommune%20s%C3%B8ker%20Kunstkonsulent&cc=Hanne-Lena.wilks@snasa.kommune.no
 
 ------------------------------------------------------------
-29. Kunstlandskap MIDT- Trondheim kommune søker kunstfaglig prosjektledelse
+31. Kunstlandskap MIDT- Trondheim kommune søker kunstfaglig prosjektledelse
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -502,23 +536,6 @@ https://www.offentligkunstoppdrag.no/utlysning/kunstlandskap-midt-trondheim-komm
 
 Application URL:
 mailto:bcn@trondheim.kommune.no?subject=Søknad på: Kunstlandskap%20MIDT-%20Trondheim%20kommune%20s%C3%B8ker%20kunstfaglig%20prosjektledelse&cc=ingrid.vold.bjorkamo@trondheim.kommune.no
-
-------------------------------------------------------------
-30. Utlysning: Kunstnerisk utsmykning – Nye Eide barneskole
-
-Source: KORO Oppdragsportal
-Country: Norway
-Type: Artist commission
-Deadline: Not parsed (date not parsed)
-Budget: 300 000 NOK
-Contact email: postmottak@hustadvika.kommune.no
-Change status: unchanged
-
-URL:
-https://www.offentligkunstoppdrag.no/utlysning/utlysning-kunstnerisk-utsmykning-nye-eide-barneskole/
-
-Application URL:
-mailto:postmottak@hustadvika.kommune.no?subject=Søknad på: Utlysning%3A%20Kunstnerisk%20utsmykning%20%E2%80%93%20Nye%20Eide%20barneskole
 
 ============================================================
 

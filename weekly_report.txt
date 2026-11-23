@@ -6,34 +6,17 @@ Open opportunities: 33
 Upcoming opportunities: 0
 Expired or completed opportunities: 14
 Possible new monitored items: 0
-New opportunities: 3
-Changed opportunities: 2
+New opportunities: 0
+Changed opportunities: 0
 Errors: 0
 
 ------------------------------------------------------------
-1. Kunstkonsulent for Bryn skole, Bærum kommune
+1. Omfattende kunstdokumentasjonsoppdrag i Innlandet - fotodokumentasjon og registrering av kunstverk i fylkeshusene
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-11-23 (7 days left)
-Budget: 2 000 000 NOK
-Contact email: kulturogsamarbeid@baerum.kommune.no
-Change status: unchanged
-
-URL:
-https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-for-bryn-skole-baerum-kommune/
-
-Application URL:
-mailto:kulturogsamarbeid@baerum.kommune.no?subject=Søknad på: Kunstkonsulent%20for%20Bryn%20skole%2C%20B%C3%A6rum%20kommune&cc=isabel.shergill@baerum.kommune.no
-
-------------------------------------------------------------
-2. Omfattende kunstdokumentasjonsoppdrag i Innlandet - fotodokumentasjon og registrering av kunstverk i fylkeshusene
-
-Source: KORO Oppdragsportal
-Country: Norway
-Type: Art consultant
-Deadline: 2026-11-26 (10 days left)
+Deadline: 2026-11-26 (3 days left)
 Budget: Not listed on source page (NOK)
 Contact email: siri.leira@oplandia.no
 Change status: unchanged
@@ -45,12 +28,12 @@ Application URL:
 mailto:siri.leira@oplandia.no?subject=Søknad på: Omfattende%20kunstdokumentasjonsoppdrag%20i%20Innlandet%20-%20fotodokumentasjon%20og%20registrering%20av%20kunstverk%20i%20fylkeshusene&cc=christel.sverre@kunstbanken.no
 
 ------------------------------------------------------------
-3. Kunstkonsulent til Bjørneklova barnehage, Fredrikstad
+2. Kunstkonsulent til Bjørneklova barnehage, Fredrikstad
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-01 (15 days left)
+Deadline: 2026-12-01 (8 days left)
 Budget: 610 000 NOK
 Contact email: postmottak@fredrikstad.kommune.no
 Change status: unchanged
@@ -62,12 +45,12 @@ Application URL:
 mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Kunstkonsulent%20til%20Bj%C3%B8rneklova%20barnehage%2C%20Fredrikstad&cc=ireost@fredrikstad.kommune.no
 
 ------------------------------------------------------------
-4. Kunstkonsulent til St. Hansfjellet parkeringshus og tilfluktsrom
+3. Kunstkonsulent til St. Hansfjellet parkeringshus og tilfluktsrom
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-01 (15 days left)
+Deadline: 2026-12-01 (8 days left)
 Budget: 900 000 NOK
 Contact email: postmottak@fredrikstad.kommune.no
 Change status: unchanged
@@ -79,15 +62,15 @@ Application URL:
 mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Kunstkonsulent%20til%20St.%20Hansfjellet%20parkeringshus%20og%20tilfluktsrom&cc=ireost@fredrikstad.kommune.no
 
 ------------------------------------------------------------
-5. KORO søker kurator til kunstoppdrag ved Evenes flystasjon i Nordland
+4. KORO søker kurator til kunstoppdrag ved Evenes flystasjon i Nordland
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-12-02 (16 days left)
+Deadline: 2026-12-02 (9 days left)
 Budget: 2 350 000 NOK
 Contact email: post@koro.no
-Change status: new
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/koro-soker-kurator-til-kunstoppdrag-ved-evenes-flystasjon-i-nordland/
@@ -96,15 +79,15 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20kunstoppdrag%20ved%20Evenes%20flystasjon%20i%20Nordland&cc=agk@koro.no
 
 ------------------------------------------------------------
-6. Kurator til Meteorologisk institutt
+5. Kurator til Meteorologisk institutt
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-12-03 (17 days left)
+Deadline: 2026-12-03 (10 days left)
 Budget: 1 500 000 NOK
 Contact email: post@koro.no
-Change status: new
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/kurator-til-meteorologisk-institutt/
@@ -113,12 +96,12 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: Kurator%20til%20Meteorologisk%20institutt&cc=agk@koro.no
 
 ------------------------------------------------------------
-7. Open Call for Saften flerbrukshus på Leikanger
+6. Open Call for Saften flerbrukshus på Leikanger
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Open prequalification
-Deadline: 2026-12-07 (21 days left)
+Deadline: 2026-12-07 (14 days left)
 Budget: 700 000 NOK
 Contact email: postmottak@sogndal.kommune.no
 Change status: unchanged
@@ -130,15 +113,15 @@ Application URL:
 mailto:postmottak@sogndal.kommune.no?subject=Søknad på: Open%20Call%20for%20Saften%20flerbrukshus%20p%C3%A5%20Leikanger
 
 ------------------------------------------------------------
-8. KORO søker utvalgsmedlemmer til ordningen for prosjektstøtte - LOK
+7. KORO søker utvalgsmedlemmer til ordningen for prosjektstøtte - LOK
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-09 (23 days left)
+Deadline: 2026-12-09 (16 days left)
 Budget: Not listed on source page (NOK)
 Contact email: post@koro.no
-Change status: new
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/koro-soker-utvalgsmedlemmer-til-ordningen-for-prosjektstotte-lok/
@@ -147,12 +130,12 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20utvalgsmedlemmer%20til%20ordningen%20for%20prosjektst%C3%B8tte%20-%20LOK
 
 ------------------------------------------------------------
-9. OPEN CALL- MELD DIN INTERESSE: Åpen prekvalifisering kunstprosjekt Nye Aker og Nye Rikshospitalet (ARH)
+8. OPEN CALL- MELD DIN INTERESSE: Åpen prekvalifisering kunstprosjekt Nye Aker og Nye Rikshospitalet (ARH)
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-12-18 (32 days left)
+Deadline: 2026-12-18 (25 days left)
 Budget: 68 000 000 NOK
 Contact email: kunst.arh@sykehusbygg.no
 Change status: unchanged
@@ -164,21 +147,38 @@ Application URL:
 mailto:kunst.arh@sykehusbygg.no?subject=Søknad på: OPEN%20CALL-%20MELD%20DIN%20INTERESSE%3A%20%C3%85pen%20prekvalifisering%20kunstprosjekt%20%20Nye%20Aker%20%20og%20Nye%20Rikshospitalet%20%28ARH%29
 
 ------------------------------------------------------------
-10. KORO søker kurator til prosjekt for Museene i Akershus, Grinimuseet
+9. KORO søker kurator til prosjekt for Museene i Akershus, Grinimuseet
 
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-05-08 (173 days left)
+Deadline: 2027-05-08 (166 days left)
 Budget: 260 000 NOK
 Contact email: post@koro.no
-Change status: changed
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/koro-soker-kurator-til-prosjekt-for-museene-i-akershus-grinimuseet/
 
 Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20prosjekt%20for%20Museene%20i%20Akershus%2C%20Grinimuseet&cc=akh@koro.no
+
+------------------------------------------------------------
+10. Kunstkonsulent for Bryn skole, Bærum kommune
+
+Source: KORO Oppdragsportal
+Country: Norway
+Type: Art consultant
+Deadline: 2026-11-23 (deadline today)
+Budget: 2 000 000 NOK
+Contact email: kulturogsamarbeid@baerum.kommune.no
+Change status: unchanged
+
+URL:
+https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-for-bryn-skole-baerum-kommune/
+
+Application URL:
+mailto:kulturogsamarbeid@baerum.kommune.no?subject=Søknad på: Kunstkonsulent%20for%20Bryn%20skole%2C%20B%C3%A6rum%20kommune&cc=isabel.shergill@baerum.kommune.no
 
 ------------------------------------------------------------
 11. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
@@ -240,7 +240,7 @@ Type: Art consultant
 Deadline: Not parsed (date not parsed)
 Budget: 500 000 NOK
 Contact email: arnt.normann.fredheim@moss.kommune.no
-Change status: changed
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-til-utsmykking-ny-legevaktbygning-i-moss-kommune/

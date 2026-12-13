@@ -9,7 +9,7 @@ Upcoming opportunities: 0
 Expired or completed opportunities: 16
 Possible new monitored items: 2
 New opportunities: 0
-Changed opportunities: 3
+Changed opportunities: 0
 Errors: 0
 
 ------------------------------------------------------------
@@ -242,7 +242,7 @@ Type: Art consultant
 Deadline: Not parsed (date not parsed)
 Budget: 2 000 000 NOK
 Contact email: kunst@nesodden.kommune.no
-Change status: changed
+Change status: unchanged
 
 URL:
 https://www.offentligkunstoppdrag.no/utlysning/kunstkonsulent-nesoddtangen-barneskole-og-flerbrukshall/

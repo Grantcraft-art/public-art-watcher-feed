@@ -6,9 +6,9 @@ PUBLIC ART WATCHER
 
 Open opportunities: 16
 Upcoming opportunities: 0
-Expired or completed opportunities: 16
+Expired or completed opportunities: 17
 Possible new monitored items: 2
-New opportunities: 0
+New opportunities: 1
 Changed opportunities: 0
 Errors: 0
 

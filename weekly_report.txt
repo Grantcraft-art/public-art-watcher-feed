@@ -4,12 +4,12 @@ SOURCE HEALTH WARNING: 1 source(s) could not be refreshed: Malmö Konst. The rep
 PUBLIC ART WATCHER
 ============================================================
 
-Open opportunities: 16
+Open opportunities: 15
 Upcoming opportunities: 0
 Expired or completed opportunities: 17
 Possible new monitored items: 2
-New opportunities: 1
-Changed opportunities: 0
+New opportunities: 0
+Changed opportunities: 1
 Errors: 0
 
 ------------------------------------------------------------
@@ -18,7 +18,7 @@ Errors: 0
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-12-18 (5 days left)
+Deadline: 2026-12-18 (4 days left)
 Budget: 68 000 000 NOK
 Contact email: kunst.arh@sykehusbygg.no
 Change status: unchanged
@@ -35,7 +35,7 @@ mailto:kunst.arh@sykehusbygg.no?subject=Søknad på: OPEN%20CALL-%20MELD%20DIN%2
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-28 (15 days left)
+Deadline: 2026-12-28 (14 days left)
 Budget: 1 750 000 NOK
 Contact email: inaotzko@gmail.com
 Change status: unchanged
@@ -52,7 +52,7 @@ mailto:inaotzko@gmail.com?subject=Søknad på: %C3%85pen%20utlysning%20kunstpros
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Open prequalification
-Deadline: 2026-12-29 (16 days left)
+Deadline: 2026-12-29 (15 days left)
 Budget: Not listed on source page (NOK)
 Contact email: forde.helene@gmail.com
 Change status: unchanged
@@ -69,7 +69,7 @@ mailto:forde.helene@gmail.com?subject=Søknad på: OPEN%20CALL%20-%20Prekvalifis
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-04 (22 days left)
+Deadline: 2027-01-04 (21 days left)
 Budget: 2 500 000 NOK
 Contact email: postmottak@kul.oslo.kommune.no
 Change status: unchanged
@@ -86,7 +86,7 @@ mailto:postmottak@kul.oslo.kommune.no?subject=Søknad på: Oslo%20kommunes%20kun
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-04 (22 days left)
+Deadline: 2027-01-04 (21 days left)
 Budget: 4 000 000 NOK
 Contact email: postmottak@kul.oslo.kommune.no
 Change status: unchanged
@@ -103,7 +103,7 @@ mailto:postmottak@kul.oslo.kommune.no?subject=Søknad på: Oslo%20kommunes%20kun
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-01-14 (32 days left)
+Deadline: 2027-01-14 (31 days left)
 Budget: 2 200 000 NOK
 Contact email: byromsprosjektet@gmail.com
 Change status: unchanged
@@ -120,7 +120,7 @@ mailto:byromsprosjektet@gmail.com?subject=Søknad på: To%20kunstverk%20i%20%C3%
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-15 (33 days left)
+Deadline: 2027-01-15 (32 days left)
 Budget: 2 175 000 NOK
 Contact email: ellingsrudasen.kunst@gmail.com
 Change status: unchanged
@@ -137,7 +137,7 @@ https://skjema.oslo.kommune.no/id/16606
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-05-08 (146 days left)
+Deadline: 2027-05-08 (145 days left)
 Budget: 260 000 NOK
 Contact email: post@koro.no
 Change status: unchanged
@@ -149,24 +149,7 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20prosjekt%20for%20Museene%20i%20Akershus%2C%20Grinimuseet&cc=akh@koro.no
 
 ------------------------------------------------------------
-9. Kurator til minnested for 25. juni
-
-Source: KORO Oppdragsportal
-Country: Norway
-Type: Consultant assignment
-Deadline: 2026-12-13 (deadline today)
-Budget: 5 000 000 NOK
-Contact email: post@koro.no
-Change status: unchanged
-
-URL:
-https://www.offentligkunstoppdrag.no/utlysning/kurator-til-minnested-for-25-juni/
-
-Application URL:
-mailto:post@koro.no?subject=Søknad på: Kurator%20til%20minnested%20for%2025.%20juni&cc=tho@koro.no,ibr@koro.no
-
-------------------------------------------------------------
-10. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
+9. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -183,7 +166,7 @@ Application URL:
 mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Arena%20Fredrikstad%3A%20Oppdrag%20for%20to%20kunstkonsulenter%2Fkuratorer&cc=ireost@fredrikstad.kommune.no
 
 ------------------------------------------------------------
-11. KORO søker kurator til kunstoppdrag ved Evenes flystasjon i Nordland
+10. KORO søker kurator til kunstoppdrag ved Evenes flystasjon i Nordland
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -200,7 +183,7 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20kunstoppdrag%20ved%20Evenes%20flystasjon%20i%20Nordland&cc=agk@koro.no
 
 ------------------------------------------------------------
-12. Kunstkonsulent for Rud videregående skole
+11. Kunstkonsulent for Rud videregående skole
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -217,7 +200,7 @@ Application URL:
 mailto:post@afk.no?subject=Søknad på: Kunstkonsulent%20for%20Rud%20videreg%C3%A5ende%20skole&cc=synnoveoy@afk.no
 
 ------------------------------------------------------------
-13. Kunstkonsulent til utsmykking ny legevaktbygning i Moss kommune
+12. Kunstkonsulent til utsmykking ny legevaktbygning i Moss kommune
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -234,7 +217,7 @@ Application URL:
 mailto:arnt.normann.fredheim@moss.kommune.no?subject=Søknad på: Kunstkonsulent%20til%20utsmykking%20ny%20legevaktbygning%20i%20Moss%20kommune&cc=glenn.johannessen@mkeiendom.no
 
 ------------------------------------------------------------
-14. Kunstkonsulent – Nesoddtangen barneskole og flerbrukshall
+13. Kunstkonsulent – Nesoddtangen barneskole og flerbrukshall
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -251,7 +234,7 @@ Application URL:
 mailto:kunst@nesodden.kommune.no?subject=Søknad på: Kunstkonsulent%20%E2%80%93%20Nesoddtangen%20barneskole%20og%20flerbrukshall
 
 ------------------------------------------------------------
-15. Kurator til Meteorologisk institutt
+14. Kurator til Meteorologisk institutt
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -268,12 +251,12 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: Kurator%20til%20Meteorologisk%20institutt&cc=agk@koro.no
 
 ------------------------------------------------------------
-16. Förskolan Winquists väg | Spånga
+15. Förskolan Winquists väg | Spånga
 
 Source: Stockholm konst — Utlysningar
 Country: Sweden
 Type: Public art commission
-Deadline: 2027-01-06 (24 days left)
+Deadline: 2027-01-06 (23 days left)
 Budget: Not listed on source page (SEK)
 
 URL:

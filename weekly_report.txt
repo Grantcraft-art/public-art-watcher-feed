@@ -1,15 +1,13 @@
-SOURCE HEALTH WARNING: 1 source(s) could not be refreshed: Malmö Konst. The report continues using last-known-good data for those sources. Verify time-sensitive listings at the official source.
-
 ============================================================
 PUBLIC ART WATCHER
 ============================================================
 
-Open opportunities: 15
+Open opportunities: 16
 Upcoming opportunities: 0
 Expired or completed opportunities: 17
-Possible new monitored items: 2
+Possible new monitored items: 1
 New opportunities: 0
-Changed opportunities: 1
+Changed opportunities: 0
 Errors: 0
 
 ------------------------------------------------------------
@@ -18,7 +16,7 @@ Errors: 0
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2026-12-18 (4 days left)
+Deadline: 2026-12-18 (2 days left)
 Budget: 68 000 000 NOK
 Contact email: kunst.arh@sykehusbygg.no
 Change status: unchanged
@@ -35,7 +33,7 @@ mailto:kunst.arh@sykehusbygg.no?subject=Søknad på: OPEN%20CALL-%20MELD%20DIN%2
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2026-12-28 (14 days left)
+Deadline: 2026-12-28 (12 days left)
 Budget: 1 750 000 NOK
 Contact email: inaotzko@gmail.com
 Change status: unchanged
@@ -52,7 +50,7 @@ mailto:inaotzko@gmail.com?subject=Søknad på: %C3%85pen%20utlysning%20kunstpros
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Open prequalification
-Deadline: 2026-12-29 (15 days left)
+Deadline: 2026-12-29 (13 days left)
 Budget: Not listed on source page (NOK)
 Contact email: forde.helene@gmail.com
 Change status: unchanged
@@ -69,7 +67,7 @@ mailto:forde.helene@gmail.com?subject=Søknad på: OPEN%20CALL%20-%20Prekvalifis
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-04 (21 days left)
+Deadline: 2027-01-04 (19 days left)
 Budget: 2 500 000 NOK
 Contact email: postmottak@kul.oslo.kommune.no
 Change status: unchanged
@@ -86,7 +84,7 @@ mailto:postmottak@kul.oslo.kommune.no?subject=Søknad på: Oslo%20kommunes%20kun
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-04 (21 days left)
+Deadline: 2027-01-04 (19 days left)
 Budget: 4 000 000 NOK
 Contact email: postmottak@kul.oslo.kommune.no
 Change status: unchanged
@@ -103,7 +101,7 @@ mailto:postmottak@kul.oslo.kommune.no?subject=Søknad på: Oslo%20kommunes%20kun
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-01-14 (31 days left)
+Deadline: 2027-01-14 (29 days left)
 Budget: 2 200 000 NOK
 Contact email: byromsprosjektet@gmail.com
 Change status: unchanged
@@ -120,7 +118,7 @@ mailto:byromsprosjektet@gmail.com?subject=Søknad på: To%20kunstverk%20i%20%C3%
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-15 (32 days left)
+Deadline: 2027-01-15 (30 days left)
 Budget: 2 175 000 NOK
 Contact email: ellingsrudasen.kunst@gmail.com
 Change status: unchanged
@@ -137,7 +135,7 @@ https://skjema.oslo.kommune.no/id/16606
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-05-08 (145 days left)
+Deadline: 2027-05-08 (143 days left)
 Budget: 260 000 NOK
 Contact email: post@koro.no
 Change status: unchanged
@@ -256,7 +254,7 @@ mailto:post@koro.no?subject=Søknad på: Kurator%20til%20Meteorologisk%20institu
 Source: Stockholm konst — Utlysningar
 Country: Sweden
 Type: Public art commission
-Deadline: 2027-01-06 (23 days left)
+Deadline: 2027-01-06 (21 days left)
 Budget: Not listed on source page (SEK)
 
 URL:
@@ -264,6 +262,22 @@ https://www.kommersannons.se/stockholm/Notice/NoticeOverview.aspx?ProcurementId=
 
 Application URL:
 https://www.kommersannons.se/stockholm/Notice/NoticeOverview.aspx?ProcurementId=55897
+
+------------------------------------------------------------
+16. Nytt skissuppdrag för konstnärer på Sveriges ambassad i Paris
+
+Source: Statens konstråd
+Country: Sweden
+Type: Sketch assignment
+Deadline: 2027-01-18 (33 days left)
+Budget: 2 500 000 SEK
+Sketch fee: 80 000 SEK
+
+URL:
+https://statenskonstrad.se/utlysning/nytt-skissuppdrag-for-konstnarer-pa-sveriges-ambassad-i-paris/
+
+Procurement URL:
+https://tendsign.com/doc.aspx?MeFormsNoticeID=106108
 
 
 ============================================================
@@ -273,17 +287,7 @@ POSSIBLE NEW OPPORTUNITIES DETECTED
 These items appeared on monitored official source pages, but the watcher could not yet parse them as fully verified opportunities. Treat them as leads and verify on the official source page.
 
 ------------------------------------------------------------
-1. Så söker du konstnärliga uppdrag
-
-Source: Malmö Konst — Open Calls
-Status: needs_review
-Deadline: Not parsed
-
-URL:
-https://malmo.se/Sa-arbetar-vi-med.../Kultur---projekt-och-satsningar/Malmo-konst/Open-calls---konstnarliga-utlysningar/Sa-soker-du-konstnarliga-uppdrag.html
-
-------------------------------------------------------------
-2. Bil.1 Utlysning Konstprogram Winquist väg Spånga
+1. Bil.1 Utlysning Konstprogram Winquist väg Spånga
 
 Source: Stockholm konst — Utlysningar
 Status: needs_review

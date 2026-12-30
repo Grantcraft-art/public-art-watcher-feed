@@ -18,7 +18,7 @@ Errors: 0
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-04 (6 days left)
+Deadline: 2027-01-04 (5 days left)
 Budget: 2 500 000 NOK
 Contact email: postmottak@kul.oslo.kommune.no
 Change status: unchanged
@@ -35,7 +35,7 @@ mailto:postmottak@kul.oslo.kommune.no?subject=Søknad på: Oslo%20kommunes%20kun
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-04 (6 days left)
+Deadline: 2027-01-04 (5 days left)
 Budget: 4 000 000 NOK
 Contact email: postmottak@kul.oslo.kommune.no
 Change status: unchanged
@@ -52,7 +52,7 @@ mailto:postmottak@kul.oslo.kommune.no?subject=Søknad på: Oslo%20kommunes%20kun
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-01-14 (16 days left)
+Deadline: 2027-01-14 (15 days left)
 Budget: 2 200 000 NOK
 Contact email: byromsprosjektet@gmail.com
 Change status: unchanged
@@ -69,7 +69,7 @@ mailto:byromsprosjektet@gmail.com?subject=Søknad på: To%20kunstverk%20i%20%C3%
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Art consultant
-Deadline: 2027-01-15 (17 days left)
+Deadline: 2027-01-15 (16 days left)
 Budget: 2 175 000 NOK
 Contact email: ellingsrudasen.kunst@gmail.com
 Change status: unchanged
@@ -86,7 +86,7 @@ https://skjema.oslo.kommune.no/id/16606
 Source: KORO Oppdragsportal
 Country: Norway
 Type: Consultant assignment
-Deadline: 2027-05-08 (130 days left)
+Deadline: 2027-05-08 (129 days left)
 Budget: 260 000 NOK
 Contact email: post@koro.no
 Change status: unchanged
@@ -98,24 +98,7 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20prosjekt%20for%20Museene%20i%20Akershus%2C%20Grinimuseet&cc=akh@koro.no
 
 ------------------------------------------------------------
-6. OPEN CALL - Prekvalifisering for kunstprosjekt til Rolland skole i Bergen
-
-Source: KORO Oppdragsportal
-Country: Norway
-Type: Open prequalification
-Deadline: 2026-12-29 (deadline today)
-Budget: Not listed on source page (NOK)
-Contact email: forde.helene@gmail.com
-Change status: unchanged
-
-URL:
-https://www.offentligkunstoppdrag.no/utlysning/open-call-prekvalifisering-for-kunstprosjekt-til-rolland-skole-i-bergen/
-
-Application URL:
-mailto:forde.helene@gmail.com?subject=Søknad på: OPEN%20CALL%20-%20Prekvalifisering%20for%20kunstprosjekt%20til%20Rolland%20skole%20i%20Bergen
-
-------------------------------------------------------------
-7. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
+6. Arena Fredrikstad: Oppdrag for to kunstkonsulenter/kuratorer
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -132,7 +115,7 @@ Application URL:
 mailto:postmottak@fredrikstad.kommune.no?subject=Søknad på: Arena%20Fredrikstad%3A%20Oppdrag%20for%20to%20kunstkonsulenter%2Fkuratorer&cc=ireost@fredrikstad.kommune.no
 
 ------------------------------------------------------------
-8. KORO søker kurator til kunstoppdrag ved Evenes flystasjon i Nordland
+7. KORO søker kurator til kunstoppdrag ved Evenes flystasjon i Nordland
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -149,7 +132,7 @@ Application URL:
 mailto:post@koro.no?subject=Søknad på: KORO%20s%C3%B8ker%20kurator%20til%20kunstoppdrag%20ved%20Evenes%20flystasjon%20i%20Nordland&cc=agk@koro.no
 
 ------------------------------------------------------------
-9. Kunstkonsulent for Rud videregående skole
+8. Kunstkonsulent for Rud videregående skole
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -166,7 +149,7 @@ Application URL:
 mailto:post@afk.no?subject=Søknad på: Kunstkonsulent%20for%20Rud%20videreg%C3%A5ende%20skole&cc=synnoveoy@afk.no
 
 ------------------------------------------------------------
-10. Kunstkonsulent til utsmykking ny legevaktbygning i Moss kommune
+9. Kunstkonsulent til utsmykking ny legevaktbygning i Moss kommune
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -183,7 +166,7 @@ Application URL:
 mailto:arnt.normann.fredheim@moss.kommune.no?subject=Søknad på: Kunstkonsulent%20til%20utsmykking%20ny%20legevaktbygning%20i%20Moss%20kommune&cc=glenn.johannessen@mkeiendom.no
 
 ------------------------------------------------------------
-11. Kunstkonsulent – Nesoddtangen barneskole og flerbrukshall
+10. Kunstkonsulent – Nesoddtangen barneskole og flerbrukshall
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -200,7 +183,7 @@ Application URL:
 mailto:kunst@nesodden.kommune.no?subject=Søknad på: Kunstkonsulent%20%E2%80%93%20Nesoddtangen%20barneskole%20og%20flerbrukshall
 
 ------------------------------------------------------------
-12. Kurator til Meteorologisk institutt
+11. Kurator til Meteorologisk institutt
 
 Source: KORO Oppdragsportal
 Country: Norway
@@ -215,6 +198,23 @@ https://www.offentligkunstoppdrag.no/utlysning/kurator-til-meteorologisk-institu
 
 Application URL:
 mailto:post@koro.no?subject=Søknad på: Kurator%20til%20Meteorologisk%20institutt&cc=agk@koro.no
+
+------------------------------------------------------------
+12. OPEN CALL - Prekvalifisering for kunstprosjekt til Rolland skole i Bergen
+
+Source: KORO Oppdragsportal
+Country: Norway
+Type: Open prequalification
+Deadline: Not parsed (date not parsed)
+Budget: Not listed on source page (NOK)
+Contact email: forde.helene@gmail.com
+Change status: changed
+
+URL:
+https://www.offentligkunstoppdrag.no/utlysning/open-call-prekvalifisering-for-kunstprosjekt-til-rolland-skole-i-bergen/
+
+Application URL:
+mailto:forde.helene@gmail.com?subject=Søknad på: OPEN%20CALL%20-%20Prekvalifisering%20for%20kunstprosjekt%20til%20Rolland%20skole%20i%20Bergen
 
 ------------------------------------------------------------
 13. OPEN CALL- MELD DIN INTERESSE: Åpen prekvalifisering kunstprosjekt Nye Aker og Nye Rikshospitalet (ARH)
@@ -239,7 +239,7 @@ mailto:kunst.arh@sykehusbygg.no?subject=Søknad på: OPEN%20CALL-%20MELD%20DIN%2
 Source: Stockholm konst — Utlysningar
 Country: Sweden
 Type: Public art commission
-Deadline: 2027-01-06 (8 days left)
+Deadline: 2027-01-06 (7 days left)
 Budget: Not listed on source page (SEK)
 
 URL:
@@ -254,7 +254,7 @@ https://www.kommersannons.se/stockholm/Notice/NoticeOverview.aspx?ProcurementId=
 Source: Statens konstråd
 Country: Sweden
 Type: Sketch assignment
-Deadline: 2027-01-18 (20 days left)
+Deadline: 2027-01-18 (19 days left)
 Budget: 2 500 000 SEK
 Sketch fee: 80 000 SEK
 
